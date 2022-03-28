@@ -4,7 +4,7 @@ O projeto consiste em uma aplicação para que as pessoas entrem ou como vendedo
 O sistema fará apenas uma ponte entre eles, para que haja mais segurança e mais opções.
 
 Diagrama de Classes de Domínio:
-![domain](![](https://user-images.githubusercontent.com/97911287/160459444-f0fab025-0598-4dd3-a050-6f8bcf524357.jpeg))
+![domain](![](https://user-images.githubusercontent.com/97911287/160459444-f0fab025-0598-4dd3-a050-6f8bcf524357.jpeg)
 
 Diagrama de Atividade:
 ![activity](https://user-images.githubusercontent.com/97911287/160459534-71d012f2-68c9-456f-ae36-526830f02fa4.jpeg)
