@@ -13,14 +13,17 @@ Diagrama de Atividade:
 ![activity](https://user-images.githubusercontent.com/97911287/160459534-71d012f2-68c9-456f-ae36-526830f02fa4.jpeg)
 
 
-Diagrama de Casos de Uso (Giovanna):
+Diagrama de Casos de Uso:
 
 ![Untitled Diagram](https://user-images.githubusercontent.com/97911287/160461325-921d0a19-b6ed-43f7-922a-e9b14cb19a96.png)
 
 
-Diagrama de Casos de Uso (Gustavo):
+Especificação Caso de Uso (Giovanna):
+
+
+Especificação Caso de Uso (Gustavo):
 
 
 
-Diagrama de Casos de Uso (Lucas):
+Especificação Caso de Uso (Lucas):
 
