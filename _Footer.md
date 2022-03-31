@@ -27,16 +27,7 @@ Especificação Caso de Uso (Gustavo):
 Especificação Caso de Uso (Lucas):
 
 
-Protótipo figma (Giovanna):
+Protótipo figma:
 
 ![image](https://user-images.githubusercontent.com/97911287/160953733-b0ebad2d-8add-472d-a685-139a0f1e5207.png)
-
-
-Protótipo figma (Gustavo):
-
-
-Protótipo figma (Lucas):
-
-
-
 
