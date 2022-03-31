@@ -1,6 +1,6 @@
 Projeto do curso Desenvolvimento de Sistemas.
 
-O projeto consiste em uma aplicação para que as pessoas entrem ou como vendedores ou clientes, onde os vendedores irão disponibilizar jogos para que os clientes aluguem.
+O projeto consiste em um site para que as pessoas entrem ou como vendedores ou clientes, onde os vendedores irão disponibilizar jogos para que os clientes aluguem.
 O sistema fará apenas uma ponte entre eles, para que haja mais segurança e mais opções.
 
 Diagrama de Classes de Domínio:
@@ -15,7 +15,7 @@ Diagrama de Atividade:
 
 Diagrama de Casos de Uso:
 
-![Untitled Diagram](https://user-images.githubusercontent.com/97911287/160461325-921d0a19-b6ed-43f7-922a-e9b14cb19a96.png)
+![DCU](https://user-images.githubusercontent.com/97911287/161078195-2a12dd67-cf58-466b-adab-ff67e14e2407.jpeg)
 
 
 Especificação Caso de Uso (Giovanna):
