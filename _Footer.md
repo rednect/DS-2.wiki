@@ -19,7 +19,7 @@ Diagrama de Casos de Uso:
 
 Especificação de caso de uso da classe Login 
 
-![](blob:https://web.whatsapp.com/6ce93fad-44e2-4284-a0f7-cd8bef816623)
+
 
 
 
