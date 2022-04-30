@@ -5,8 +5,7 @@ O sistema fará apenas uma ponte entre eles, para que haja mais segurança e mai
 
 Diagrama de Classes de Domínio:
 
-![domain](https://user-images.githubusercontent.com/97911287/160459444-f0fab025-0598-4dd3-a050-6f8bcf524357.jpeg)
-
+![classes](https://user-images.githubusercontent.com/97911287/166117729-e5b74c2b-a7ec-4c1e-89a6-aa66f64577f9.jpeg)
 
 Diagrama de Atividade:
 
