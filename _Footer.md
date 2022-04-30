@@ -15,8 +15,7 @@ Diagrama de Atividade:
 
 Diagrama de Casos de Uso:
 
-![DCU](https://user-images.githubusercontent.com/97911287/161078195-2a12dd67-cf58-466b-adab-ff67e14e2407.jpeg)
-
+![dcu](https://user-images.githubusercontent.com/97911287/166115733-1fd9f65c-9ee7-4047-be59-e05ea2504c6c.jpeg)
 
 Protótipo Figma:
 
