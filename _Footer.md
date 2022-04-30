@@ -42,6 +42,10 @@ Para o cliente alugar o jogo -
 ![Alugar](https://user-images.githubusercontent.com/97911287/161096602-bfc1d8c0-1d16-46f5-81f0-13661561ca20.png)
 
 
+Diagrama de Sequência:
+
+![seq](https://user-images.githubusercontent.com/97911287/166122885-b94f49d4-0a1d-46e3-8ec3-f96fb1776845.jpeg)
+
 
 
 
