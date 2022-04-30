@@ -9,8 +9,7 @@ Diagrama de Classes de Domínio:
 
 Diagrama de Atividade:
 
-![activity](https://user-images.githubusercontent.com/97911287/160459534-71d012f2-68c9-456f-ae36-526830f02fa4.jpeg)
-
+![atividade](https://user-images.githubusercontent.com/97911287/166122666-d523f247-d9de-46c0-900d-ffb67451422b.jpeg)
 
 Diagrama de Casos de Uso:
 
