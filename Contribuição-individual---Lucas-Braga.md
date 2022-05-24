@@ -9,3 +9,5 @@ Diagrama de sequência
 
 ![DiagramaSequencia drawio (3)](https://user-images.githubusercontent.com/68246758/170068775-b2b80c45-63f3-4301-aa15-0f323a1a7fd2.png)
 
+![DiagramaSequencia drawio (4)](https://user-images.githubusercontent.com/68246758/170069079-ef2e79fc-cf0f-48cc-9ca3-436d80ac7589.png)
+
