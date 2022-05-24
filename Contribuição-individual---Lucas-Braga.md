@@ -1,8 +1,11 @@
 Especificação:
 
-![WhatsApp Image 2022-05-02 at 00 36 30](https://user-images.githubusercontent.com/68246758/166181362-9d70a0a0-0044-43b5-8210-100dc6422388.jpeg)
+<img width="520" alt="Captura de Tela 2022-05-24 às 12 04 10" src="https://user-images.githubusercontent.com/68246758/170068631-0dd84ccc-d92b-4e78-bd83-d395178e75d9.png">
+
 
 Diagrama de sequência
 
 ![diagramaSequencia drawio (1)](https://user-images.githubusercontent.com/68246758/167282342-30992a48-8c76-4c90-ba43-16b35d059212.png)
+
+![DiagramaSequencia drawio (3)](https://user-images.githubusercontent.com/68246758/170068775-b2b80c45-63f3-4301-aa15-0f323a1a7fd2.png)
 
