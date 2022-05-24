@@ -5,5 +5,5 @@ Especificação:
 
 Diagrama de sequência
 
-![DiagramaSequencia drawio (4)](https://user-images.githubusercontent.com/68246758/170069079-ef2e79fc-cf0f-48cc-9ca3-436d80ac7589.png)
+![DiagramaSequencia drawio (5)](https://user-images.githubusercontent.com/68246758/170070698-fa997cda-1b12-4ae2-9436-6ec483c671c1.png)
 
