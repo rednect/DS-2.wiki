@@ -5,8 +5,7 @@ Especificação:
 
 Diagrama de sequência
 
-![DiagramaSequencia (1) drawio (1)](https://user-images.githubusercontent.com/68246758/170386543-dac37c1f-da07-475c-9f67-9c834f4a931c.png)
-
+![DiagramaSequencia (1) (1) drawio](https://user-images.githubusercontent.com/68246758/170387033-b2f43aad-619e-41b2-82b1-488959393c3c.png)
 
 
 Diagrama de Classes de Projeto
