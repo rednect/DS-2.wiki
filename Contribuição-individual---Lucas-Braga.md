@@ -5,10 +5,10 @@ Especificação:
 
 Diagrama de sequência
 
-![DiagramaSequencia (1) (1) drawio](https://user-images.githubusercontent.com/68246758/170387033-b2f43aad-619e-41b2-82b1-488959393c3c.png)
 
+![DiagramaSequencia (1) (1) drawio (1)](https://user-images.githubusercontent.com/68246758/170389872-435fd858-fb09-485a-a54c-08916c4dcce1.png)
 
 Diagrama de Classes de Projeto
 
-![ClasseDeProjeto (3) drawio](https://user-images.githubusercontent.com/68246758/170387423-2366bc09-026e-4a91-91db-5a6679414f8a.png)
+![Uploading ClasseDeProjeto (3).drawio.png…]()
 
