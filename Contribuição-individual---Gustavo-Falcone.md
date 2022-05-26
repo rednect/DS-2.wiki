@@ -5,5 +5,5 @@ Especificação de caso de uso:
 
 Diagrama de Sequência:
 
-![WhatsApp Image 2022-05-25 at 22 24 18](https://user-images.githubusercontent.com/68246758/170395926-7f7f980d-dc1e-45c5-b3c7-ded0e86d5677.jpeg)
+![diagramaseq drawio (3)](https://user-images.githubusercontent.com/104802216/170403378-ce617d8a-83a0-4878-baca-3cf46de02061.png)
 
