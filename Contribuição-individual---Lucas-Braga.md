@@ -10,5 +10,5 @@ Diagrama de sequência
 
 Diagrama de Classes de Projeto
 
-![DiagramaSequencia (1) (1) drawio (1)](https://user-images.githubusercontent.com/68246758/170389943-245fca3c-263d-4675-ab73-16beb70c8358.png)
+![ClasseDeProjeto (3) drawio](https://user-images.githubusercontent.com/68246758/170389969-3c7893f8-f38b-4df6-ae2f-e9c8cd08736c.png)
 
