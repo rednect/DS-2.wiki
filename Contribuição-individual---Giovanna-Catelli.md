@@ -5,8 +5,7 @@ Especificação Caso de Uso - Postar Jogo
 
 Diagrama de Sequência - Postar Jogo
 
-![WhatsApp Image 2022-05-02 at 16 27 57](https://user-images.githubusercontent.com/97911287/166313374-50ba7511-09be-490c-99c0-639d76123c69.jpeg)
-
+![a49882e6-9c62-48ff-a920-cad8539e617f](https://user-images.githubusercontent.com/97911287/172032454-9bb92967-a38c-4fe9-9446-2ac1d9903c1e.jpg)
 
 Diagrama de Classe de Projeto - Postar Jogo
 
