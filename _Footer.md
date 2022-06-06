@@ -19,6 +19,11 @@ Diagrama de Pacotes:
 
 ![DiagramaComponentes drawio](https://user-images.githubusercontent.com/68246758/172096464-568a1a05-03ce-4391-89f4-6f3f48f0d3cd.png)
 
+Diagrama de Componentes:
+
+![DiagramaDeComponente](https://user-images.githubusercontent.com/68246758/172097832-50a464a9-c099-45b8-bbcd-95a37df2e681.png)
+
+
 Arquitetura em Camadas:
 
 ![DiagramaCamadas drawio](https://user-images.githubusercontent.com/68246758/170398700-4a05987c-d645-4e98-b41d-8f77c5149e49.png)
