@@ -21,8 +21,7 @@ Diagrama de Pacotes:
 
 Diagrama de Componentes:
 
-![DiagramaDeComponente](https://user-images.githubusercontent.com/68246758/172097832-50a464a9-c099-45b8-bbcd-95a37df2e681.png)
-
+![DiagramaDeComponente drawio](https://user-images.githubusercontent.com/68246758/172097917-cc5358f3-389e-4ab5-902d-b68eb9dbd708.png)
 
 Arquitetura em Camadas:
 
