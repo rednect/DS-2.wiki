@@ -17,7 +17,7 @@ Diagrama de Casos de Uso:
 
 Diagrama de Pacotes:
 
-![DiagramaComponentes](https://user-images.githubusercontent.com/68246758/170398638-ceef94ee-fc89-4d04-94a9-0fed3560f8ba.png)
+![DiagramaComponentes drawio](https://user-images.githubusercontent.com/68246758/172096464-568a1a05-03ce-4391-89f4-6f3f48f0d3cd.png)
 
 Arquitetura em Camadas:
 
