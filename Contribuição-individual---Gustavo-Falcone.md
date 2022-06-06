@@ -7,3 +7,7 @@ Diagrama de Sequência:
 
 ![diagramaseqnovo drawio](https://user-images.githubusercontent.com/104802216/172242237-90ba5f57-b05e-4f9d-880e-807775c6dde1.png)
 
+Diagrama Classe de projeto:
+
+![diagseq drawio](https://user-images.githubusercontent.com/104802216/172242385-f1fd1bf0-3a89-4eeb-b674-2064a9ebb9ff.png)
+
