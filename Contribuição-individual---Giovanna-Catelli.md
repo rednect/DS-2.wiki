@@ -9,6 +9,5 @@ Diagrama de Sequência - Postar Jogo
 
 Diagrama de Classe de Projeto - Postar Jogo
 
-![ffafdbee-ab98-4b37-b5ee-a1a0bd854c73](https://user-images.githubusercontent.com/97911287/168837162-92bc8ec2-6e46-428a-9fbc-58c339e5df54.jpg)
-
+![3206d18a-ea86-41f2-b0da-8c18830c259a](https://user-images.githubusercontent.com/97911287/172088727-f156a18f-2b4e-48da-94b5-c6bffb7b0550.jpg)
 
