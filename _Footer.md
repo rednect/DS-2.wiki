@@ -15,7 +15,7 @@ Diagrama de Casos de Uso:
 
 ![dcu](https://user-images.githubusercontent.com/97911287/166115733-1fd9f65c-9ee7-4047-be59-e05ea2504c6c.jpeg)
 
-Diagrama de Pacotes:
+Diagrama de Componentes:
 
 ![DiagramaComponentes](https://user-images.githubusercontent.com/68246758/170398638-ceef94ee-fc89-4d04-94a9-0fed3560f8ba.png)
 
