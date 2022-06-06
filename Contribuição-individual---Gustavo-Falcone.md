@@ -5,5 +5,5 @@ Especificação de caso de uso:
 
 Diagrama de Sequência:
 
-![diagramaseq drawio (3)](https://user-images.githubusercontent.com/104802216/170403378-ce617d8a-83a0-4878-baca-3cf46de02061.png)
+![diagramaseqnovo drawio](https://user-images.githubusercontent.com/104802216/172242237-90ba5f57-b05e-4f9d-880e-807775c6dde1.png)
 
