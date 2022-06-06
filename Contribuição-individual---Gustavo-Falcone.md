@@ -10,5 +10,6 @@ Diagrama de Sequência:
 Diagrama Classe de projeto:
 
 
-![diagseq drawio (1)](https://user-images.githubusercontent.com/104802216/172263019-766ca126-bde8-4bb0-a198-704cac018de4.png)
+![diagseq drawio (2)](https://user-images.githubusercontent.com/104802216/172263158-60dd4c4a-206c-46ea-924d-3ed27be84538.png)
+
 
